@@ -185,9 +185,6 @@ The integrated surveillance pipeline follows this workflow:
 **Program:** B.Tech CSE (AI & ML)  
 **University:** Sanskriti University
 
-**Group Members:**
-- Add your name and enrollment number here.
-- Add other team members here.
 
 ## 📜 License
 
